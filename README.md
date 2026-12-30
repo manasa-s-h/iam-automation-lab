@@ -1,4 +1,4 @@
-﻿# IAM Automation Lab - Active Directory IAM Automation Lab
+﻿# Active Directory IAM Automation Lab
 
 ## Project Overview
 
@@ -16,6 +16,30 @@ The project demonstrates how enterprise IAM teams automate employee identity lif
 - Generate secure initial passwords and require password changes at first sign-in.
 - Validate account changes after automation.
 - Record IAM lifecycle activities in centralized audit logs.
+
+## Bulk User Provisioning
+
+**Script:** `scripts/Provisioning/Create-NorthstarUsers.ps1`
+
+**Input file:** `sample-data/sample-employees.csv`
+
+Developed a CSV-driven PowerShell automation script to perform bulk Active Directory user provisioning.
+
+The automation:
+
+- Reads employee information from a CSV input file.
+- Processes employee records in bulk.
+- Creates Active Directory user accounts.
+- Places users in the appropriate department Organizational Units (OUs).
+- Generates random initial passwords for provisioned accounts.
+- Requires users to change their passwords at first sign-in.
+- Assigns department-based security group memberships.
+- Exports generated initial credentials to a separate restricted file.
+- Supports validation of account creation and provisioning results.
+
+**Lab execution:** Successfully provisioned 119 employee accounts using the bulk provisioning script.
+
+The generated credential file is maintained separately with restricted access and is not included in the public GitHub repository.
 
 ## IAM Lifecycle Automation
 
@@ -146,4 +170,4 @@ This project demonstrates practical IAM engineering skills in:
 
 ## Disclaimer
 
-IAM Automation Lab is a fictional enterprise lab demonstration purposes. All employee identities and organizational information are fictional.
+IAM Automation Lab is a fictional enterprise lab for demonstration purposes. All employee identities and organizational information are fictional.
