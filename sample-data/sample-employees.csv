@@ -1,0 +1,4 @@
+﻿"DisplayName","username","email","UPN","OU","company","department"
+"Alex Carter","alex.carter","alex.carter@example.com","alex.carter@adlab.local","OU=IT,OU=Departments,OU=IAM,DC=adlab,DC=local","Northstar","IT"
+"Morgan Lee","morgan.lee","morgan.lee@example.com","morgan.lee@adlab.local","OU=HR,OU=Departments,OU=IAM,DC=adlab,DC=local","Northstar","HR"
+"Jamie Wilson","jamie.wilson","jamie.wilson@example.com","jamie.wilson@adlab.local","OU=Sales,OU=Departments,OU=IAM,DC=adlab,DC=local","Northstar","Sales"

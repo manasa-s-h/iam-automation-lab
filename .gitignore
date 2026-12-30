@@ -1,0 +1,23 @@
+# Backup scripts
+*-Backup.ps1
+*.backup.ps1
+
+# Credentials and secrets
+.env
+.env.*
+*.Initial-Credential.csv
+Secure/
+credentials/
+
+# Real audit data and logs
+Audit/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
