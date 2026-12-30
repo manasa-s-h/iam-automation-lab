@@ -1,8 +1,8 @@
-﻿# IAM Automation Lab â€“ Active Directory IAM Automation Lab
+﻿# IAM Automation Lab - Active Directory IAM Automation Lab
 
 ## Project Overview
 
-IAM Automation Lab is a enterprise Active Directory Identity and Access Management (IAM) automation lab built using Windows Server, Active Directory Domain Services, and PowerShell.
+IAM Automation Lab is an enterprise Active Directory Identity and Access Management (IAM) automation lab built using Windows Server, Active Directory Domain Services, and PowerShell.
 
 The project demonstrates how enterprise IAM teams automate employee identity lifecycle operations while enforcing access controls, validating account changes, and maintaining audit records.
 
@@ -19,9 +19,9 @@ The project demonstrates how enterprise IAM teams automate employee identity lif
 
 ## IAM Lifecycle Automation
 
-### 1. Joiner â€“ Employee Provisioning
+### 1. Joiner - Employee Provisioning
 
-Script: `scripts/Joiner/New-IAM Automation LabEmployee.ps1`
+**Script:** `scripts/Joiner/New-NorthstarEmployee.ps1`
 
 Automates new employee onboarding by:
 
@@ -34,9 +34,9 @@ Automates new employee onboarding by:
 - Verifying account creation and group membership.
 - Recording the result in the audit log.
 
-### 2. Mover â€“ Department Transfer
+### 2. Mover - Department Transfer
 
-Script: `scripts/Mover/Move-IAM Automation LabEmployee.ps1`
+**Script:** `scripts/Mover/Move-NorthstarEmployee.ps1`
 
 Automates employee department transfers by:
 
@@ -49,9 +49,9 @@ Automates employee department transfers by:
 - Verifying the final account state.
 - Recording the transfer in the audit log.
 
-### 3. Leaver â€“ Employee Deprovisioning
+### 3. Leaver - Employee Deprovisioning
 
-Script: `scripts/Leaver/Disable-IAM Automation LabEmployee.ps1`
+**Script:** `scripts/Leaver/Disable-NorthstarEmployee.ps1`
 
 Automates employee offboarding by:
 
@@ -61,7 +61,7 @@ Automates employee offboarding by:
 - Moving the account to the Leavers OU.
 - Preserving the account for audit and retention purposes.
 - Verifying the final account state.
-- Recording the offboarding result in the audit log.
+- Recording the offboarding result.
 
 ## Audit and Reporting
 
@@ -79,20 +79,21 @@ They provide:
 ## Project Structure
 
 ```text
-IAM Automation Lab/
-â”œâ”€â”€ docs/
-â”œâ”€â”€ reports/
-â”‚   â””â”€â”€ sample-audit-summary.csv
-â”œâ”€â”€ sample-data/
-â”‚   â””â”€â”€ sample-employees.csv
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ Auditing/
-â”‚   â”œâ”€â”€ Joiner/
-â”‚   â”œâ”€â”€ Leaver/
-â”‚   â”œâ”€â”€ Mover/
-â”‚   â”œâ”€â”€ Provisioning/
-â”‚   â””â”€â”€ Validation/
-â””â”€â”€ README.md
+IAM-Automation-Lab/
+|-- docs/
+|-- reports/
+|   `-- sample-audit-summary.csv
+|-- sample-data/
+|   `-- sample-employees.csv
+|-- scripts/
+|   |-- Auditing/
+|   |-- Joiner/
+|   |-- Leaver/
+|   |-- Mover/
+|   |-- Provisioning/
+|   `-- Validation/
+`-- README.md
+
 ```
 
 ## Technology Stack
@@ -118,7 +119,7 @@ The project includes end-to-end lab testing of the three primary IAM lifecycle w
 | Leaver | Account disabled, department groups removed, account moved to Leavers OU |
 | Auditing | Lifecycle actions recorded with success or failure status |
 
-All three primary lifecycle automations have been successfully tested in the IAM Automation Lab lab environment.
+All three primary lifecycle automations have been successfully tested in the IAM Automation Lab environment.
 
 ## Security Considerations
 
@@ -145,4 +146,4 @@ This project demonstrates practical IAM engineering skills in:
 
 ## Disclaimer
 
-IAM Automation Lab is a fictional enterprise lab created for educational, portfolio, and professional demonstration purposes. All employee identities and organizational information are fictional.
+IAM Automation Lab is a fictional enterprise lab demonstration purposes. All employee identities and organizational information are fictional.
